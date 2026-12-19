@@ -1,0 +1,148 @@
+{
+  "scenario": "Réseau linéaire",
+  "seed": 2027,
+  "plan": {
+    "name": "Isoler A",
+    "actions": [
+      {
+        "time": 1,
+        "node": "A",
+        "type": "isolate"
+      }
+    ]
+  },
+  "stats": {
+    "total": 3,
+    "healthy": 2,
+    "infected": 1,
+    "isolated": 1,
+    "restored": 0,
+    "affected": 1,
+    "percent": 33.333333333333336,
+    "available": true,
+    "downtime": 0,
+    "availability": 100
+  },
+  "journal": [
+    {
+      "id": 1,
+      "time": 0,
+      "type": "Infection",
+      "node": "A",
+      "source": null,
+      "before": "Sain",
+      "after": "Infecté",
+      "cause": "Incident initial",
+      "result": "Deux fichiers altérés",
+      "impact": "Aucun"
+    },
+    {
+      "id": 2,
+      "time": 1,
+      "type": "Isolement",
+      "node": "A",
+      "source": null,
+      "before": "Infecté",
+      "after": "Infecté · isolé",
+      "cause": "Décision avant contacts",
+      "result": "Connexions suspendues",
+      "impact": "Aucun"
+    },
+    {
+      "id": 3,
+      "time": 1,
+      "type": "Contact",
+      "node": "B",
+      "source": "A",
+      "before": "Sain",
+      "after": "Sain",
+      "cause": "Source isolée",
+      "result": "Aucune transmission",
+      "impact": "Aucun"
+    },
+    {
+      "id": 4,
+      "time": 2,
+      "type": "Contact",
+      "node": "B",
+      "source": "A",
+      "before": "Sain",
+      "after": "Sain",
+      "cause": "Source isolée",
+      "result": "Aucune transmission",
+      "impact": "Aucun"
+    },
+    {
+      "id": 5,
+      "time": 3,
+      "type": "Contact",
+      "node": "B",
+      "source": "A",
+      "before": "Sain",
+      "after": "Sain",
+      "cause": "Source isolée",
+      "result": "Aucune transmission",
+      "impact": "Aucun"
+    },
+    {
+      "id": 6,
+      "time": 4,
+      "type": "Contact",
+      "node": "B",
+      "source": "A",
+      "before": "Sain",
+      "after": "Sain",
+      "cause": "Source isolée",
+      "result": "Aucune transmission",
+      "impact": "Aucun"
+    },
+    {
+      "id": 7,
+      "time": 5,
+      "type": "Contact",
+      "node": "B",
+      "source": "A",
+      "before": "Sain",
+      "after": "Sain",
+      "cause": "Source isolée",
+      "result": "Aucune transmission",
+      "impact": "Aucun"
+    },
+    {
+      "id": 8,
+      "time": 6,
+      "type": "Contact",
+      "node": "B",
+      "source": "A",
+      "before": "Sain",
+      "after": "Sain",
+      "cause": "Source isolée",
+      "result": "Aucune transmission",
+      "impact": "Aucun"
+    },
+    {
+      "id": 9,
+      "time": 7,
+      "type": "Contact",
+      "node": "B",
+      "source": "A",
+      "before": "Sain",
+      "after": "Sain",
+      "cause": "Source isolée",
+      "result": "Aucune transmission",
+      "impact": "Aucun"
+    },
+    {
+      "id": 10,
+      "time": 8,
+      "type": "Contact",
+      "node": "B",
+      "source": "A",
+      "before": "Sain",
+      "after": "Sain",
+      "cause": "Source isolée",
+      "result": "Aucune transmission",
+      "impact": "Aucun"
+    }
+  ]
+}

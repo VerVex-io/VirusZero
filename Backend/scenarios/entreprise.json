@@ -1,0 +1,98 @@
+{
+  "name": "Réseau d’entreprise",
+  "nodes": [
+    "PC-RH",
+    "RELAIS-N",
+    "PC-VENTE",
+    "PC-COMPTA",
+    "RELAIS-S",
+    "PC-ADMIN",
+    "SRV-FIC",
+    "SRV-APP",
+    "PC-DEV",
+    "PC-OPS",
+    "PC-ACC",
+    "PC-DIR"
+  ],
+  "edges": [
+    [
+      "PC-RH",
+      "RELAIS-N"
+    ],
+    [
+      "PC-RH",
+      "PC-VENTE"
+    ],
+    [
+      "RELAIS-N",
+      "PC-COMPTA"
+    ],
+    [
+      "RELAIS-N",
+      "RELAIS-S"
+    ],
+    [
+      "PC-VENTE",
+      "PC-ADMIN"
+    ],
+    [
+      "PC-COMPTA",
+      "SRV-FIC"
+    ],
+    [
+      "RELAIS-S",
+      "SRV-APP"
+    ],
+    [
+      "PC-ADMIN",
+      "SRV-APP"
+    ],
+    [
+      "SRV-FIC",
+      "SRV-APP"
+    ],
+    [
+      "SRV-APP",
+      "PC-DEV"
+    ],
+    [
+      "SRV-APP",
+      "PC-OPS"
+    ],
+    [
+      "PC-DEV",
+      "PC-ACC"
+    ],
+    [
+      "PC-OPS",
+      "PC-DIR"
+    ]
+  ],
+  "initial": "PC-RH",
+  "priority": "SRV-APP",
+  "seed": 2027,
+  "duration": 16,
+  "probability": 0.65,
+  "strategies": [
+    {
+      "name": "Couper le serveur applicatif",
+      "actions": [
+        {
+          "time": 1,
+          "node": "SRV-APP",
+          "type": "isolate"
+        }
+      ]
+    },
+    {
+      "name": "Confiner le poste RH",
+      "actions": [
+        {
+          "time": 1,
+          "node": "PC-RH",
+          "type": "isolate"
+        }
+      ]
+    }
+  ]
+}

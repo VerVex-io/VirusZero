@@ -1,0 +1,45 @@
+{
+  "name": "Réseau linéaire",
+  "nodes": [
+    "A",
+    "B",
+    "C"
+  ],
+  "edges": [
+    [
+      "A",
+      "B"
+    ],
+    [
+      "B",
+      "C"
+    ]
+  ],
+  "initial": "A",
+  "priority": "B",
+  "seed": 2027,
+  "duration": 8,
+  "probability": 1,
+  "strategies": [
+    {
+      "name": "Isoler B",
+      "actions": [
+        {
+          "time": 1,
+          "node": "B",
+          "type": "isolate"
+        }
+      ]
+    },
+    {
+      "name": "Isoler A",
+      "actions": [
+        {
+          "time": 1,
+          "node": "A",
+          "type": "isolate"
+        }
+      ]
+    }
+  ]
+}

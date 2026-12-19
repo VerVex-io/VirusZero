@@ -1,0 +1,4 @@
+node_modules/
+Frontend/dist/
+*.log
+Backend/scenarios/custom/*.json

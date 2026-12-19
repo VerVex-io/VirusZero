@@ -1,0 +1,17 @@
+{
+  "name": "virus-zero",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "Frontend",
+    "Backend"
+  ],
+  "scripts": {
+    "setup": "npm install",
+    "dev": "node dev.js",
+    "test": "npm test -w Backend",
+    "test:ui": "npm run build && node --test Frontend/tests/browser.test.js",
+    "build": "npm run build -w Frontend",
+    "start": "node Backend/src/server.js"
+  }
+}
